@@ -2,6 +2,8 @@
 
 ## Diffie-Hellman-Merkle Key Exchange
 
+Alice and Bob are far apart but want to establish a shared secret.
+
 In lecture, we discussed the famous key exchange problem. How do two parties,
 operating at a distance, agree on a symmetric key? The approach we study in this
 lab (a classic cryptographic protocol) was invented prior to the discovery of RSA.
